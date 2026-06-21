@@ -41,9 +41,9 @@ const HOTSPOTS: Hotspot[] = [
     label: 'Implant Neck',
     title: 'Ultra-Slim Neck',
     description: 'Helps minimize crestal bone stress and supports biological harmony.',
-    x: 23,
-    y: 58,
-    card: 'left',
+    x: 35,
+    y: 29,
+    card: 'right',
   },
   {
     id: 'threads',
@@ -300,12 +300,13 @@ function HotspotMarker({
 }
 
 function FeatureCallout({ hotspot, active }: { hotspot: Hotspot; active: boolean }) {
-  const cardX = hotspot.card === 'left' ? hotspot.x - 20 : hotspot.x + 7;
-  const cardY = hotspot.y + (hotspot.id === 'apex' ? 9 : 7);
+  const cardX =
+    hotspot.id === 'apex' ? hotspot.x - 11 : hotspot.card === 'left' ? hotspot.x - 20 : hotspot.x + 7;
+  const cardY = hotspot.y + (hotspot.id === 'apex' ? 6 : 7);
 
   return (
     <div
-      className={`feature-callout ${hotspot.card === 'left' ? 'feature-left' : 'feature-right'} ${
+      className={`feature-callout feature-callout-${hotspot.id} ${hotspot.card === 'left' ? 'feature-left' : 'feature-right'} ${
         active ? 'feature-callout-active' : ''
       }`}
       style={

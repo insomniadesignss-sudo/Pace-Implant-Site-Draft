@@ -145,11 +145,14 @@ a {
 
 .hero-video {
   position: absolute;
-  inset: 0;
+  inset: -7% -7% -11%;
   z-index: 0;
-  width: 100%;
-  height: 100%;
+  width: 114%;
+  height: 118%;
+  max-width: none;
+  max-height: none;
   object-fit: cover;
+  object-position: center center;
   filter: saturate(1.08) contrast(1.05);
 }
 
@@ -190,10 +193,10 @@ a {
 
 .hero-copy {
   position: absolute;
-  left: clamp(1.25rem, 5vw, 5rem);
-  top: 28%;
+  left: clamp(1.25rem, 4.5vw, 4.5rem);
+  top: 24%;
   z-index: 7;
-  max-width: 31rem;
+  max-width: 28rem;
   animation: copyIn 1s cubic-bezier(0.16, 1, 0.3, 1) both;
 }
 
@@ -209,15 +212,15 @@ a {
 .hero-copy h1 {
   margin: 0;
   color: white;
-  font-size: clamp(2.8rem, 7vw, 7rem);
+  font-size: clamp(2.65rem, 5vw, 5.45rem);
   font-weight: 560;
-  line-height: 0.94;
+  line-height: 0.96;
   letter-spacing: -0.035em;
 }
 
 .hero-copy > p:last-child {
-  max-width: 25rem;
-  margin: 1.35rem 0 0;
+  max-width: 22rem;
+  margin: 1rem 0 0;
   color: rgb(255 255 255 / 0.74);
   font-size: clamp(0.95rem, 1.4vw, 1.08rem);
   line-height: 1.7;
@@ -326,6 +329,16 @@ a {
   transform: rotate(-18deg);
 }
 
+.feature-callout-apex .feature-line {
+  left: 0.8rem;
+  right: auto;
+  top: -1.05rem;
+  width: clamp(4rem, 8vw, 7rem);
+  background: linear-gradient(90deg, transparent, rgb(216 14 45 / 0.82), rgb(255 255 255 / 0.82));
+  transform: rotate(-28deg);
+  transform-origin: left center;
+}
+
 .feature-card {
   position: relative;
   margin-top: 1.25rem;
@@ -416,11 +429,14 @@ a {
 
 .family-bg-video {
   position: absolute;
-  inset: 0;
+  inset: -6% -8% -12%;
   z-index: 0;
-  width: 100%;
-  height: 100%;
+  width: 116%;
+  height: 120%;
+  max-width: none;
+  max-height: none;
   object-fit: cover;
+  object-position: center center;
   opacity: 0.96;
   filter: saturate(1.3) contrast(1.1) brightness(1.16);
 }
